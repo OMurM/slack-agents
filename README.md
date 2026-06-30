@@ -9,22 +9,6 @@ Un proyecto experimental para integrar Agentes de Inteligencia Artificial direct
 *   **Diseño Modular:** Arquitectura pensada para facilitar la escalabilidad hacia sistemas multi-agente.
 *   **Open Source Ready:** Diseñado para ser fácilmente desplegable y configurable por otros usuarios.
 
-## Roadmap del Proyecto
-
-### Fase 1: El MVP (Conexión Base)
-- [ ] Configurar aplicación de Slack (Socket Mode).
-- [ ] Crear estructura base del proyecto.
-- [ ] Integrar proveedor LLM (OpenRouter).
-- [ ] Lograr que el bot responda menciones y mensajes directos.
-
-### Fase 2: Contexto y Memoria
-- [ ] Implementar la capacidad de leer el historial de los hilos (threads) de Slack para dar contexto continuo al agente.
-
-### Fase 3: Ecosistema Multi-Agente
-- [ ] Introducir un agente Orquestador.
-- [ ] Crear subagentes con tareas específicas.
-- [ ] Permitir la comunicación y paso de tareas entre agentes antes de entregar la respuesta final al usuario.
-
 ## Requisitos Previos
 
 Para ejecutar este proyecto, necesitarás:
